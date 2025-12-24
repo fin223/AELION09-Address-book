@@ -1,0 +1,157 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            color: white;
+            background-color: #2d2d2d;
+        }
+        
+        .form-container {
+            
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            padding: 20px;
+            width: 1000px;
+            height: 300px;
+        }
+
+        label {
+            display: block;
+        }
+
+        /* Quand l'écran devient plus petit (par exemple, inférieur à 600px), on cache les labels */
+        @media (max-width: 1000px) {
+            label {
+                display: none;
+            }
+        }
+
+        @media (max-height: 500px) {
+            label {
+                display: none;
+            }
+        }
+
+        .field-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background: #3b82f6;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2563eb;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border-color: white;
+            background-color: #2563eb;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <form id="simple-form" class="form-container">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="field-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Name..." form-control="name" required>
+            </div>
+            <div class="field-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Email..." form-control="email" required>
+            </div>
+            <div class="field-group">
+                <label for="phone">Phone:</label>
+                <input type="phone" id="phone" placeholder="Phone..." form-control="phone" required>
+            </div>
+        </fieldset>
+        
+        <button type="submit">Valider</button>
+    </form>
+    <script src="js/form-handler/form-handler.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier formulaire</title>
+</head>
+<body>
+    <form id="single-form">
+        <fieldset>
+            <legend>
+                Personal Information
+            </legend>
+            <label for="Name">Name:</label>
+            <input type="text" id="name">
+            <label for="Email">Email:</label>
+            <input type="text" id="email">
+        </fieldset>
+        <button type="submit" id="submit">Submit</button>
+        
+        <button type="reset">test du reset</button>
+        <button type="button">bouton</button>
+        <button disabled="disabled">boutton desactiver</button>
+        <script src="form-handler/form-handler.js"></script>
+    </form>
+    
+</body>
+</html> -->

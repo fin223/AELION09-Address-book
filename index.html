@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML / CSS / JS</title>
+
+        <style>
+            h1 {
+                color: #888;
+                font-weight: bold;
+            }
+
+            ul {
+                list-style-type: none;
+            }
+
+            ul > li:nth-child(2) {
+                font-weight: bold;
+            }
+
+            /* ... */
+            ul[role]>li.trois {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <h1></h1>
+
+        <ul role="list">
+            <li>Ligne 1</li>
+            <li>Ligne 2</li>
+            <li class="trois">Ligne 3</li>
+            <li>
+                <ul>
+                    <li class="trois">... non ciblé</li>
+                </ul>
+            </li>
+        </ul>
+
+        <script>
+            document.querySelector('h1').innerText = 'HTML / CSS / JS'
+            const selector = '.trois' // Sélecteur class "."
+            document.querySelector(selector).innerHTML = 'Je change'
+        </script>
+    </body>
+</html>
